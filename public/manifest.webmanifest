@@ -1,0 +1,23 @@
+{
+  "id": "/",
+  "name": "EMAİHL Kütüphane Otomasyonu",
+  "short_name": "EMAİHL",
+  "description": "Elazığ Merkez Anadolu İmam Hatip Lisesi için geliştirilmiş modern kütüphane yönetim sistemi.",
+  "lang": "tr",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "categories": ["education", "books", "productivity"],
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64 192x192 256x256 512x512",
+      "type": "image/x-icon",
+      "purpose": "any maskable"
+    }
+  ]
+}
